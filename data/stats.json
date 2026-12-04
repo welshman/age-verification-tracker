@@ -1,14 +1,14 @@
 {
-  "total": 55,
+  "total": 57,
   "by_region": {
+    "Global": 34,
     "Europe": 17,
-    "Global": 32,
     "Americas": 4,
     "Asia-Pacific": 2
   },
   "by_status": {
-    "Proposed": 11,
+    "Proposed": 13,
     "Active": 44
   },
-  "last_updated": "2026-12-03 06:59 UTC"
+  "last_updated": "2026-12-04 14:48 UTC"
 }
