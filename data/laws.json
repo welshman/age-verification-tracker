@@ -1,5 +1,53 @@
 [
   {
+    "id": "fcf0b471ce",
+    "title": "Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.",
+    "country": "USA",
+    "region": "Global",
+    "status": "Proposed",
+    "effective_date": "2026-12-17",
+    "summary": "Massachusetts Governor Maura Healey has signed legislation unanimously passed by the state legislature that mandates phone-free schools and takes aim at social media companies that design their products to induce unhealthy use in minors. As EPIC said upon the legislature’s passage of the bill, the new law is an overall win for social media users … Continued",
+    "fines": "See source for details",
+    "authority": "EPIC",
+    "url": "https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/",
+    "tags": [
+      "minor"
+    ],
+    "last_updated": "2026-12-18"
+  },
+  {
+    "id": "c6ad7369ac",
+    "title": "PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout",
+    "country": "USA",
+    "region": "Global",
+    "status": "Active",
+    "effective_date": "2026-12-16",
+    "summary": "The announcement comes after an EPIC- and Fairplay-led coalition called on the FTC in May 2025 to investigate Google for violating COPPA with its rollout of the Gemini AI companion.",
+    "fines": "See source for details",
+    "authority": "EPIC",
+    "url": "https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout-2/",
+    "tags": [
+      "COPPA"
+    ],
+    "last_updated": "2026-12-18"
+  },
+  {
+    "id": "c6ad7369ac",
+    "title": "PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout",
+    "country": "USA",
+    "region": "Global",
+    "status": "Active",
+    "effective_date": "2026-12-16",
+    "summary": "The announcement comes after an EPIC- and Fairplay-led coalition called on the FTC in May 2025 to investigate Google for violating COPPA with its rollout of the Gemini AI companion.",
+    "fines": "See source for details",
+    "authority": "EPIC",
+    "url": "https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout/",
+    "tags": [
+      "COPPA"
+    ],
+    "last_updated": "2026-12-18"
+  },
+  {
     "id": "bf7573ad76",
     "title": "Bloomberg Government: Privacy, Child Safety Groups Pitch Model Bill to State Lawmakers",
     "country": "USA",
