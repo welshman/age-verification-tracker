@@ -1,5 +1,37 @@
 [
   {
+    "id": "0bbf5ff3e7",
+    "title": "Shattered: Discord Age Verification: 13 of 14 Vendors Limit Data",
+    "country": "USA",
+    "region": "Global",
+    "status": "Active",
+    "effective_date": "2026-12-18",
+    "summary": "“Aliya Bhatia, senior policy analyst at the Center for Democracy and Technology, told the outlet in 2025 that ‘This case lays bare the privacy risks of even so-called “privacy-protective” age-assurance approaches.’ Tom McBrien of the Electronic Privacy Information Center added that many ways to assure age exist, and not all raise the same privacy concerns.” … Continued",
+    "fines": "See source for details",
+    "authority": "EPIC",
+    "url": "https://epic.org/shattered-discord-age-verification-13-of-14-vendors-limit-data/",
+    "tags": [
+      "age verification"
+    ],
+    "last_updated": "2026-12-23"
+  },
+  {
+    "id": "389940f93c",
+    "title": "Start Magazine: American parents win the battle against Google and its AI in schools",
+    "country": "USA",
+    "region": "Americas",
+    "status": "Active",
+    "effective_date": "2026-12-17",
+    "summary": "“Associations Fairplay, Common Sense Media, and Electronic Privacy Information Center (EPIC) welcomed the FTC’s intervention, while maintaining a critical stance toward Google’s strategy. According to these organizations, the company introduced tools insufficiently tested on minors, prioritizing commercial interests over student protection.” Read more here.",
+    "fines": "See source for details",
+    "authority": "EPIC",
+    "url": "https://epic.org/start-magazine-american-parents-win-the-battle-against-google-and-its-ai-in-schools/",
+    "tags": [
+      "minor"
+    ],
+    "last_updated": "2026-12-23"
+  },
+  {
     "id": "60eb1d6d47",
     "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
     "country": "UK",
